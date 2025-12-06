@@ -16,8 +16,8 @@
 #include "Arduino_LED_Matrix.h"
 
 // WiFi credentials - CHANGE THESE!
-const char* ssid = "Main-INOUE";
-const char* password = "f20181k02";
+const char* ssid = "Your_SSID";
+const char* password = "Your_PASSWORD";
 
 // Motor driver enable flag - SET THIS!
 const bool ENABLE_MOTOR = false; // true: Enable TB6612FMG motor control, false: Disable
