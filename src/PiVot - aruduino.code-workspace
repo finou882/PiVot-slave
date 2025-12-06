@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../../../PiVot - aruduino"
+		},
+		{
+			"name": "PiVot - slave",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
