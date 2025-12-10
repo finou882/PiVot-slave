@@ -36,6 +36,7 @@ Adafruit_PWMServoDriver pwm = Adafruit_PWMServoDriver();
 #define MAX_CHANNELS 16 // PCA9685 has 16 channels
 
 // TB6612FMG motor driver pins
+#define STBY 6     // Standby pin
 #define AIN1 4     // Motor A control pin 1
 #define AIN2 2     // Motor A control pin 2
 #define BIN1 7     // Motor B control pin 1
